@@ -39,4 +39,4 @@ Both products are closed-source. The repos pinned below are open pieces of the s
 
 ## Reach me
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · apathens13@gmail.com
+[LinkedIn](https://www.linkedin.com/in/anthony-athens-322075136) · anthony.p.athens@gmail.com
